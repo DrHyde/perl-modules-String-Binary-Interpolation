@@ -4,8 +4,10 @@ use ExtUtils::MakeMaker;
 
 WriteMakefile(
   NAME         => 'String::Binary::Interpolation',
-    META_MERGE => {
+    META_ADD => {
         license => 'open_source',
+},
+META_MERGE => {
         resources => {
             repository => 'https://github.com/DrHyde/perl-modules-String-Binary-Interpolation',
             bugtracker => 'https://github.com/DrHyde/perl-modules-String-Binary-Interpolation/issues'
